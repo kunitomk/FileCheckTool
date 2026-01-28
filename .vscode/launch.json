@@ -1,0 +1,7 @@
+
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": ".NET Launch (WPF, net10)","type": "coreclr","request": "launch","preLaunchTask": "build","program": "${workspaceFolder}/src/FileCheckTool/bin/Debug/net10.0-windows/FileCheckTool.exe","cwd": "${workspaceFolder}/src/FileCheckTool","console": "internalConsole","stopAtEntry": false}
+  ]
+}

@@ -1,0 +1,7 @@
+
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "build","type": "process","command": "dotnet","args": ["build","${workspaceFolder}/src/FileCheckTool/FileCheckTool.csproj","-c","Debug"],"problemMatcher": "$msCompile","group": "build"}
+  ]
+}

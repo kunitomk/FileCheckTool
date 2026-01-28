@@ -1,0 +1,40 @@
+
+<Window x:Class="FileCheckTool.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="FileCheckTool" Height="560" Width="900" MinHeight="520" MinWidth="860">
+  <Grid Margin="16">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="*"/>
+      <RowDefinition Height="Auto"/>
+    </Grid.RowDefinitions>
+
+    <DockPanel Grid.Row="0" LastChildFill="True" Margin="0,0,0,12">
+      <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" VerticalAlignment="Center">
+        <TextBlock Text="プロファイル選択:" VerticalAlignment="Center" Margin="0,0,8,0"/>
+        <ComboBox x:Name="ProfileCombo" Width="360"/>
+        <Button x:Name="BrowseButton" Content="参照" Margin="8,0,0,0" Width="60"/>
+      </StackPanel>
+    </DockPanel>
+
+    <Border Grid.Row="1" x:Name="DropZone" BorderBrush="#2E86DE" BorderThickness="3" CornerRadius="8" Background="#EEF6FF"
+            AllowDrop="True" Padding="28" SnapsToDevicePixels="True">
+      <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+        <TextBlock Text="『プロファイル』より内蔵セットを切替" FontSize="12" Opacity="0.7" Margin="0,12,0,0"/>
+        <TextBlock Text="【ファイル】をドラッグ＆ドロップ" FontSize="24" FontWeight="SemiBold"/>
+        <TextBlock Text="または 右上の［参照］からファイル選択" Margin="0,8,0,0"/>
+      </StackPanel>
+    </Border>
+
+    <DockPanel Grid.Row="2" LastChildFill="True" Margin="0,12,0,0">
+      <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+        <Button x:Name="ValidateButton" Content="検証" Width="120" Margin="0,0,8,0"/>
+        <Button x:Name="RunButton" Content="実行" Width="120" IsEnabled="False"/>
+      </StackPanel>
+      <GroupBox Header="実行ログ" Margin="0,0,8,0">
+        <ListBox x:Name="LogList" Height="140"/>
+      </GroupBox>
+    </DockPanel>
+  </Grid>
+</Window>
